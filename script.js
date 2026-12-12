@@ -71,7 +71,7 @@ const products = {
             name: "Classic Black Cap", 
             price: "₦15,000", 
             desc: "Premium black cap for everyday wear", 
-            image: 'https://i.ibb.co/4Zbv3RwH/Snapchat-1262587088.jpg' 
+            image: 'https://drive.google.com/file/d/1ZbCUWgqzEORQ3vb1zKgg7HJJ4lqGa6QM/view?usp=drive_link' 
         },
         { 
             name: "Navy Blue Cap", 
